@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!--
+  דף ראשי של מחולל הסלוגנים הוויראלי. העמוד הזה מתורגם לעברית ומוגדר
+  כ‑RTL עבור כיווניות תקינה. כל הטקסטים הוחלפו לעברית כדי להעניק
+  חוויית משתמש מקומית. ניתן לשנות את הסגנון בקובץ style.css לפי הצורך.
+-->
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מחולל הסלוגנים הוויראלי</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>מחולל הסלוגנים הוויראלי</h1>
+        <p class="subtitle">
+          גלו את הסלוגן האישי שלכם בשניות ושתפו אותו עם העולם!
+        </p>
+      </header>
+      <section class="generator">
+        <label for="name-input" class="visually-hidden">הכנס/י שם</label>
+        <input
+          id="name-input"
+          type="text"
+          placeholder="הכנס/י את השם שלך..."
+          autocomplete="off"
+        />
+        <button id="generate-btn">צור/י סלוגן</button>
+      </section>
+      <section id="result-section" class="result hidden">
+        <div id="tagline-card" class="tagline-card"></div>
+        <button id="copy-btn" class="copy-btn hidden">העתק/י ללוח</button>
+      </section>
+      <footer>
+        <p>
+          נבנה באהבה למטרות הנאה ויראלית. אין שמירת נתונים, אין רישום –
+          פשוט תהנו ותשתפו!
+        </p>
+        <!-- קרדיט ליצירת המערכת -->
+        <p class="credit">
+          המערכת נוצרה בבינה מלאכותית על ידי חיים ברנשטיין מומחה
+          לאוטומציות ובוטים לעסקים
+        </p>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
